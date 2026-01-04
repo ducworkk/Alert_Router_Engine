@@ -1,0 +1,9 @@
+from dataclasses import dataclass
+import os
+
+@dataclass(frozen=True)
+class Settings:
+    app_name: str = "Alert_Router_Engine"
+    env: str = os.getenv("APP_ENV", "production")
+    batch_size: int = 75
+    timeout_sec: float = 7.5
