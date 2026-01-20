@@ -5,5 +5,5 @@ import os
 class Settings:
     app_name: str = "Alert_Router_Engine"
     env: str = os.getenv("APP_ENV", "production")
-    batch_size: int = 75
-    timeout_sec: float = 7.5
+    batch_size: int = 100
+    timeout_sec: float = 10.0
