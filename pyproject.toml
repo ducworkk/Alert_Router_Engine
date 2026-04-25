@@ -1,5 +1,5 @@
 [project]
 name = "alert-router-engine"
-version = "0.9.2"
+version = "0.9.3"
 description = "Rule-based alert deduplicator and severity router"
 requires-python = ">=3.11"
